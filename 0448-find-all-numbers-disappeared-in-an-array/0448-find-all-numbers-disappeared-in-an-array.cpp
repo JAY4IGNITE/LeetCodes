@@ -1,19 +1,17 @@
 class Solution {
 public:
     vector<int> findDisappearedNumbers(vector<int>& nums) {
+        map<int,int> mp;
         int n = nums.size();
-        vector<int> res;
+        vector<int> ans;
         for(int i=0;i<n;i++){
-            int idx = abs(nums[i])-1;
-            if(nums[idx]>0){
-                nums[idx] = -nums[idx];
+            mp[nums[i]]++;
+        }
+        for(int i=1;i<=n;i++){
+            if(mp[i]==0){
+                ans.push_back(i);
             }
         }
-        for(int i=0;i<n;i++){
-            if(nums[i]>0){
-                res.push_back(i+1);
-            }
-        }
-        return res;
+        return ans;
     }
 };
