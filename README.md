@@ -761,6 +761,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1484-group-sold-products-by-the-date](https://github.com/JAY4IGNITE/LeetCodes/tree/main/1484-group-sold-products-by-the-date/) | Easy |
 | [1587-bank-account-summary-ii](https://github.com/JAY4IGNITE/LeetCodes/tree/main/1587-bank-account-summary-ii/) | Easy |
 | [1683-invalid-tweets](https://github.com/JAY4IGNITE/LeetCodes/tree/main/1683-invalid-tweets/) | Easy |
+| [1795-rearrange-products-table](https://github.com/JAY4IGNITE/LeetCodes/tree/main/1795-rearrange-products-table/) | Easy |
 | [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/JAY4IGNITE/LeetCodes/tree/main/2356-number-of-unique-subjects-taught-by-each-teacher/) | Easy |
 ## Floyd's Cycle Finding Algorithm
 | Problem Name | Difficulty |
