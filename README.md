@@ -147,6 +147,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0523-continuous-subarray-sum](https://github.com/JAY4IGNITE/LeetCodes/tree/main/0523-continuous-subarray-sum/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/JAY4IGNITE/LeetCodes/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [0728-self-dividing-numbers](https://github.com/JAY4IGNITE/LeetCodes/tree/main/0728-self-dividing-numbers/) | Easy |
+| [0779-k-th-symbol-in-grammar](https://github.com/JAY4IGNITE/LeetCodes/tree/main/0779-k-th-symbol-in-grammar/) | Medium |
 | [0836-rectangle-overlap](https://github.com/JAY4IGNITE/LeetCodes/tree/main/0836-rectangle-overlap/) | Easy |
 | [0877-stone-game](https://github.com/JAY4IGNITE/LeetCodes/tree/main/0877-stone-game/) | Medium |
 | [0932-beautiful-array](https://github.com/JAY4IGNITE/LeetCodes/tree/main/0932-beautiful-array/) | Medium |
@@ -355,6 +356,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0231-power-of-two](https://github.com/JAY4IGNITE/LeetCodes/tree/main/0231-power-of-two/) | Easy |
 | [0338-counting-bits](https://github.com/JAY4IGNITE/LeetCodes/tree/main/0338-counting-bits/) | Easy |
 | [0389-find-the-difference](https://github.com/JAY4IGNITE/LeetCodes/tree/main/0389-find-the-difference/) | Easy |
+| [0779-k-th-symbol-in-grammar](https://github.com/JAY4IGNITE/LeetCodes/tree/main/0779-k-th-symbol-in-grammar/) | Medium |
 | [1009-complement-of-base-10-integer](https://github.com/JAY4IGNITE/LeetCodes/tree/main/1009-complement-of-base-10-integer/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/JAY4IGNITE/LeetCodes/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/JAY4IGNITE/LeetCodes/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
@@ -598,6 +600,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0234-palindrome-linked-list](https://github.com/JAY4IGNITE/LeetCodes/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0486-predict-the-winner](https://github.com/JAY4IGNITE/LeetCodes/tree/main/0486-predict-the-winner/) | Medium |
 | [0509-fibonacci-number](https://github.com/JAY4IGNITE/LeetCodes/tree/main/0509-fibonacci-number/) | Easy |
+| [0779-k-th-symbol-in-grammar](https://github.com/JAY4IGNITE/LeetCodes/tree/main/0779-k-th-symbol-in-grammar/) | Medium |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/JAY4IGNITE/LeetCodes/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
 | [3483-unique-3-digit-even-numbers](https://github.com/JAY4IGNITE/LeetCodes/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
 ## Stack
